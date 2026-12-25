@@ -12,7 +12,7 @@ No menus, no Kerosene dependency, and no association with any other mod.
 ## Installation
 
 1. Download `CarryDismemberedPed.asi` from the Releases page (or build it from source).
-2. Copy `CarryDismemberedPed.asi` into your ViceHook ASI / plugins folder.
+2. Copy `CarryDismemberedPed.asi` into your mods folder.
 3. Launch the game.
 
 When loaded, ViceHook logs:
