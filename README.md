@@ -2,7 +2,6 @@
 
 A simple standalone ViceHook ASI mod that lets you pick up and carry dismembered NPC corpses using the game's vanilla Pick Up (`F`) prompt and carry animations.
 
-No menus, no Kerosene dependency, and no association with any other mod.
 
 ## Requirements
 
