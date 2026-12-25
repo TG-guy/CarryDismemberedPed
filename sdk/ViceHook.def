@@ -1,0 +1,8 @@
+LIBRARY ViceHook.dll
+EXPORTS
+    scriptRegister
+    scriptUnregister
+    scriptWait
+    getGameVersion
+    getGameBase
+    logLine
